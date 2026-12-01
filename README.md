@@ -1,5 +1,8 @@
 # Livepeer Studio
 
+> [!WARNING]
+> **Livepeer Studio is deprecated.** The MistServer team is taking on Studio users through [FrameWorks](https://frameworks.network). Read the [transition post](https://livepeer.org/blog/frameworks-livepeer-studio-transition) and follow the [migration guide](https://logbook.frameworks.network/migrate/livepeer-studio) to move your streams.
+
 ## Table of Contents
 
 - [Livepeer Studio](#livepeer-studio)
